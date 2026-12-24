@@ -148,6 +148,16 @@ brew uninstall rightclick
 
 Client registrations, pairing state and user logs are separate from the package. Remove only RIGHTCLICK-owned entries when intentionally disconnecting; uninstalling a formula is not permission to delete unrelated client configuration.
 
+## Also in this tap: Tookliberties
+
+[Tookliberties](https://github.com/rossbuckley/tookliberties) shows the decisions in a change that nobody asked for, hardest to undo first.
+
+```bash
+brew install rossbuckley/tap/tookliberties
+```
+
+[Formula/tookliberties.rb](Formula/tookliberties.rb) installs the released file unchanged, pinned to the checksum in that release's `SHA256SUMS`.
+
 ---
 
 <div align="center">
