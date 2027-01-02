@@ -1,12 +1,11 @@
 class Forkweb < Formula
   desc "Mount Merkle-verified compute state from any URL over zero-sudo NFSv3"
   homepage "https://github.com/rossbuckley/forkweb"
+  url "https://github.com/rossbuckley/forkweb/releases/download/v0.1.0/forkweb-darwin-arm64.tar.gz"
+  sha256 "345720a2eb5ef087f7ce838ff06e9c3c76c0352a33eebea422184022b48fd59a"
   license "MIT"
 
   on_macos do
-    url "https://github.com/rossbuckley/forkweb/releases/download/v0.1.0/forkweb-darwin-arm64.tar.gz"
-    sha256 "345720a2eb5ef087f7ce838ff06e9c3c76c0352a33eebea422184022b48fd59a"
-
     depends_on arch: :arm64
   end
 
